@@ -1,39 +1,32 @@
 <div align="center">
-  <h1>⚡ Project Name</h1>
-  <p><strong>A crisp, one-line elevator pitch explaining what your project solves.</strong></p>
+  <!-- Typing SVG Header -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B%2C+I'm+[Your+Name];Full-Stack+Developer+%7C+Open+Source+Enthusiast;Building+cool+things+on+the+web" alt="Typing SVG" />
+</div>
 
-  <p>
-    <img src="https://img.shields.io/github/stars/username/repo?style=flat-square&color=yellow" />
-    <img src="https://img.shields.io/github/license/username/repo?style=flat-square&color=blue" />
-    <img src="https://img.shields.io/github/last-commit/username/repo?style=flat-square&color=green" />
-  </p>
+### 🚀 About Me
+- 🔭 I’m currently working on **[Project Name](https://github.com/yourusername/project)**
+- 🌱 I’m currently learning **Rust, Distributed Systems, and AI Agents**
+- 💬 Ask me about **React, TypeScript, Node.js, or System Design**
+- ⚡ Fun fact: **I debug faster with lo-fi beats and espresso.**
 
-  <p>
-    <a href="#-quick-start">Quick Start</a> •
-    <a href="#-features">Features</a> •
-    <a href="#-demo">Demo</a> •
-    <a href="#-contributing">Contributing</a>
-  </p>
+---
+
+### 🛠️ Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,go,docker,postgres,git&perline=5" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
 
-## 🎥 Demo
-> Add a clean screenshot, architecture diagram, or terminal GIF (recorded with tools like **VHS** or **asciinema**) right here.
-
-## ✨ Features
-- 🚀 **Blazing Fast:** Built with zero runtime overhead.
-- 🔌 **Plug & Play:** Works out of the box with sensible defaults.
-- 🔒 **Type-Safe:** Full TypeScript support from end to end.
-
-## 🚀 Quick Start
-
-```bash
-# 1. Clone the repository
-git clone [https://github.com/username/repo.git](https://github.com/username/repo.git)
-
-# 2. Install dependencies
-npm install
-
-# 3. Start the app
-npm run dev
+### 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yourhandle)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://yourwebsite.com)
